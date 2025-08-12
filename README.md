@@ -13,13 +13,7 @@ A lightweight (~50 lines) Python app that monitors Bitcoin prices via the CoinMa
 🔌 Easily integrates with other IFTTT-supported services
 
 🛠 Tech Stack
-Python 3.x
-
-Requests (HTTP requests library)
-
-CoinMarketCap API (for live price data)
-
-IFTTT Webhooks (for triggering notifications)
+Python 3.x, Requests (HTTP requests library), CoinMarketCap API (for live price data), IFTTT Webhooks (for triggering notifications)
 
 📦 Installation
 Clone the repository
